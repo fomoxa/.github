@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./fomoxa-banner.jpg" width="100%" alt="Fomoxa">
+  <img src="./fomoxa-banner.svg" width="100%" alt="Fomoxa">
 </p>
 
 **Open-source cross-language networking stack.**
