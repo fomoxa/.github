@@ -6,7 +6,7 @@
 
 [`com.fomoxa.networking`](https://github.com/fomoxa/com.fomoxa.networking) is an open-source, server-authoritative networking package for Unity 6000.5 or later. You write your `NetworkBehaviour` classes once. The server then runs as a Unity dedicated server, or as a .NET console app that you can put in a Docker container.
 
-**[Install](https://github.com/fomoxa/unity-docs/blob/main/getting-started/installation.md)** · **[Tutorial](https://github.com/fomoxa/unity-docs/blob/main/getting-started/tutorial/README.md)** · **[Console server](https://github.com/fomoxa/unity-docs/blob/main/console-server/overview.md)** · **[Documentation](https://github.com/fomoxa/unity-docs)** · **[Tiếng Việt](https://github.com/fomoxa/unity-docs/blob/main/vi/README.md)**
+**[Install](https://fomoxa.gitbook.io/unity-docs/get-started/installation)** · **[Tutorial](https://fomoxa.gitbook.io/unity-docs/get-started/tutorial)** · **[Console server](https://fomoxa.gitbook.io/unity-docs/console-server/overview)** · **[Documentation](https://fomoxa.gitbook.io/unity-docs)** · **[Tiếng Việt](https://fomoxa.gitbook.io/unity-docs/vi)**
 
 <p align="center">
   <a href="https://github.com/fomoxa/RedRunner"><img src="https://raw.githubusercontent.com/fomoxa/unity-docs/main/.gitbook/assets/redrunner-two-players.png" width="720" alt="Two players running side by side in the online version of Red Runner"></a>
@@ -57,7 +57,7 @@ In Unity, open the Package Manager, choose **Install package from git URL** and 
 https://github.com/fomoxa/com.fomoxa.networking.git
 ```
 
-Then choose **Tools > Fomoxa > Setup** and follow the [tutorial](https://github.com/fomoxa/unity-docs/blob/main/getting-started/tutorial/README.md).
+Then choose **Tools > Fomoxa > Setup** and follow the [tutorial](https://fomoxa.gitbook.io/unity-docs/get-started/tutorial).
 
 ## Try the console servers without Unity
 
