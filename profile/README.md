@@ -4,7 +4,7 @@
 
 # Multiplayer for Unity, with a server that can run without Unity
 
-[`com.fomoxa.networking`](https://github.com/fomoxa/com.fomoxa.networking) is an open-source, server-authoritative networking package for Unity 6000.5 or later. You write your `NetworkBehaviour` classes once. The server then runs as a Unity dedicated server, or as a .NET console app that you can put in a Docker container.
+[`com.fomoxa.networking`](https://github.com/fomoxa/com.fomoxa.networking) is an open-source, server-authoritative networking package for Unity 6000.3 (Unity 6.3 LTS) or later. You write your `NetworkBehaviour` classes once. The server then runs as a Unity dedicated server, or as a .NET console app that you can put in a Docker container.
 
 **[Install](https://fomoxa.gitbook.io/unity-docs/get-started/installation)** · **[Tutorial](https://fomoxa.gitbook.io/unity-docs/get-started/tutorial)** · **[Console server](https://fomoxa.gitbook.io/unity-docs/console-server/overview)** · **[Documentation](https://fomoxa.gitbook.io/unity-docs)** · **[Tiếng Việt](https://fomoxa.gitbook.io/unity-docs/vi)**
 
