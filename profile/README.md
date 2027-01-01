@@ -44,7 +44,7 @@ Drawing, sound and input go in a second partial file that only Unity compiles.
 |---|---|---|
 | Server code can use | Any Unity API | The package's server API, .NET and your own code |
 | Physics | Unity physics or [Rapier](https://github.com/fomoxa/networking-rapier) | Rapier |
-| Needs on the host | The Unity server build | The .NET 8 runtime (not needed with Native AOT) |
+| Needs on the host | The Unity server build | The .NET 10 runtime (not needed with Native AOT) |
 | Idle memory, Red Runner server | 150 MiB | 51 MiB, or 19 MiB with Native AOT |
 
 The memory figures are medians of 5 runs on WSL2 with no players connected, measured on a version before 0.12.1. The Unity server was a Mono build.
@@ -61,7 +61,7 @@ Then choose **Tools > Fomoxa > Setup** and follow the [tutorial](https://fomoxa.
 
 ## Try the console servers without Unity
 
-With the .NET 8 SDK, this starts four game servers and sends in a bot that plays over encrypted UDP:
+With the .NET 10 SDK, this starts four game servers and sends in a bot that plays over encrypted UDP:
 
 ```bash
 git clone https://github.com/fomoxa/fomoxa-infra-demo.git
