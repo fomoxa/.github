@@ -69,7 +69,7 @@ cd fomoxa-infra-demo
 ./scripts/run-mock-cluster.sh --bot-test
 ```
 
-On Windows, replace the last line with `powershell -ExecutionPolicy Bypass -File scripts\run-mock-cluster.ps1 --bot-test`. The same repository runs the game on Kubernetes with Agones and Nakama.
+On Windows, replace the last line with `powershell -ExecutionPolicy Bypass -File scripts\run-mock-cluster.ps1 --bot-test`. The same repository runs the game on Kubernetes with Agones and Postgres, or with three backends on three database nodes.
 
 ## Repositories for Unity
 
